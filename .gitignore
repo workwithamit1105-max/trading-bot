@@ -1,5 +1,5 @@
 __pycache__/
 *.pyc
 .env
-logs/*.log
+logs/trading_bot.log
 venv/
